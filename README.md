@@ -1,7 +1,5 @@
 # Real-Time Location Sharing App
 
-![image](https://github.com/AnasQiblawi/Real-Time-Location-Sharing-App/assets/8499322/c0b57f99-6f77-4f52-a5de-a2311a9eb91a)
-
 
 ## Overview
 
@@ -26,7 +24,7 @@ This Real-Time Location Sharing App is a web application that allows users to sh
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/AnasQiblawi/Real-Time-Location-Sharing-App.git
+   git clone with the repo url
    cd Real-Time-Location-Sharing-App
    ```
 
